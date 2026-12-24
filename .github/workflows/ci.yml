@@ -26,4 +26,4 @@ jobs:
       - name: Deploy to /opt/mortgage-calc
         run: |
           rsync -av --delete --exclude '.git' --exclude '__pycache__' ./ /opt/mortgage-calc/
-          python3 -m unittest discover -s /opt/mortgage-calc/tests -v
+          PYTHONPATH=/opt/mortgage-calc python3 -m unittest discover -s /opt/mortgage-calc/tests -v
