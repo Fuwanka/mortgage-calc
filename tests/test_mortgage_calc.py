@@ -15,7 +15,7 @@ class TestMortgageCalc(unittest.TestCase):
 
     def test_invalid_principal(self):
         with self.assertRaises(ValueError):
-            calculate_mortgage(100000, 10.0, 15)
+            calculate_mortgage(0, 10.0, 15)
 
 
 if __name__ == "__main__":
